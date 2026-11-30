@@ -5,8 +5,8 @@ Selaimessa toimiva minidemo siivousyrityksen työnjohtajalle: päivän vuorojen 
 
 > Kaikki data on keksittyä (puhelinnumerot 040 000 0xxx, sähköpostit .example-verkkotunnusta). Demo ei käsittele oikeita henkilötietoja eikä ole yhteydessä mihinkään oikeaan järjestelmään.
 
-**Demo:** _(Netlify-linkki)_  
-**Lähdekoodi:** _(GitHub-linkki)_
+**Demo:** https://siivousyritysdemo.netlify.app  
+**Lähdekoodi:** https://github.com/JohnnyRyderTech/paivan-tyonjohto
 
 ## Selostus
 

@@ -1,7 +1,7 @@
 # Selostus – Päivän työnjohto -minidemo
 
-**Demo:** _(Netlify-linkki)_  
-**Lähdekoodi:** _(GitHub-linkki)_
+**Demo:** https://siivousyritysdemo.netlify.app  
+**Lähdekoodi:** https://github.com/JohnnyRyderTech/paivan-tyonjohto
 
 ### Ongelma
 Siivousyrityksen työnjohtajan aamu voi muuttua yhdellä viestillä: joku sairastuu, ja hänen kohteilleen pitää löytää tekijä ennen kuin asiakas huomaa. Sijaista etsiessä pitää muistaa monta asiaa yhtä aikaa: kuka on vapaana, kuka ehtii kohteesta toiseen, kenellä on avain ja kenen viikkotunnit eivät ylity. Tein työnjohtajalle päivänäkymän, jossa tämä hoituu muutamalla klikkauksella.
