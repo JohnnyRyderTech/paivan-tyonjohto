@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+
+# Omat työmuistiinpanot, ei julkiseen repoon
+docs/MUISTIINPANOT.md
