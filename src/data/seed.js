@@ -1,5 +1,6 @@
 // KAIKKI DATA ON KEKSITTYÄ. Ei oikeita henkilöitä, asiakkaita tai osoitteita.
 // Puhelinnumerot ovat kuviteltuja (040 000 0xxx) ja sähköpostit varattua .example-verkkotunnusta.
+// Katuosoitteet ovat keksittyjä; postinumerot oikeilta alueilta, joten kartta näyttää oikean alueen.
 // Ajat ovat "HH:MM"-muodossa ja koskevat demon "tätä päivää".
 //
 // Data on rakennettu niin, että demossa näkyy luontevasti eri tilanteita:
@@ -21,22 +22,40 @@ export const seedCleaners = [
 
 export const seedSites = [
   { id: 's1', name: 'Toimisto Kivikallio', short: 'Kivikallio', customer: 'Kivikallio Oy', area: 'Espoo', keyRequired: true,
+    address: 'Esimerkkitie 12, 02150 Espoo',
+    notes: 'Avain avainkaapissa, lokero 3. Hälytin pois sisääntulon vieressä.',
     contact: { name: 'Kaisa Kivikallio', phone: '040 000 0101', email: 'kaisa@kivikallio.example' } },
   { id: 's2', name: 'Päiväkoti Satukallio', short: 'Satukallio', customer: 'Esimerkkikaupunki', area: 'Espoo', keyRequired: true,
+    address: 'Mallikuja 4, 02230 Espoo',
+    notes: 'Siivous lasten lähdettyä. Avain hoitajalta tai avainkaapista.',
     contact: { name: 'Päivi Päiväkoti', phone: '040 000 0102', email: 'satukallio@esimerkkikaupunki.example' } },
   { id: 's3', name: 'Kuntosali Voima', short: 'Kuntosali Voima', customer: 'Voima Fitness Oy', area: 'Espoo', keyRequired: false,
+    address: 'Testikatu 8, 02600 Espoo',
+    notes: 'Auki 24/7, sisään jäsenovesta työntekijäkoodilla.',
     contact: { name: 'Ville Voima', phone: '040 000 0103', email: 'ville@voimafitness.example' } },
   { id: 's4', name: 'Hammasklinikka Hymy', short: 'Klinikka Hymy', customer: 'Hymy Klinikat Oy', area: 'Helsinki', keyRequired: true,
+    address: 'Demokatu 21, 00100 Helsinki',
+    notes: 'Hoitohuoneet desinfioidaan ohjeen mukaan. Avain vastaanotosta.',
     contact: { name: 'Heli Hymy', phone: '040 000 0104', email: 'heli@hymyklinikat.example' } },
   { id: 's5', name: 'Porraskäytävät, As Oy Tammi', short: 'As Oy Tammi', customer: 'As Oy Tammi', area: 'Helsinki', keyRequired: false,
+    address: 'Kuvitelmantie 5, 00560 Helsinki',
+    notes: 'Kolme porrasta, aloitus A-rapusta. Ulko-oven koodi työnjohdolta.',
     contact: { name: 'Tapio Isännöitsijä', phone: '040 000 0105', email: 'isannointi@tammi.example' } },
   { id: 's6', name: 'Varasto Logistiikka', short: 'Varasto', customer: 'Logistiikka Demo Oy', area: 'Vantaa', keyRequired: true,
+    address: 'Prototyypintie 30, 01510 Vantaa',
+    notes: 'Ilmoittaudu porttikopilla. Turvakengät pakolliset.',
     contact: { name: 'Lauri Logistiikka', phone: '040 000 0106', email: 'lauri@logistiikkademo.example' } },
   { id: 's7', name: 'Koulun liikuntasali', short: 'Liikuntasali', customer: 'Esimerkkikaupunki', area: 'Helsinki', keyRequired: false,
+    address: 'Harjoituskuja 2, 00930 Helsinki',
+    notes: 'Sisään huoltoovesta koulun takapihalta.',
     contact: { name: 'Kalle Koulu', phone: '040 000 0107', email: 'liikuntasali@esimerkkikaupunki.example' } },
   { id: 's8', name: 'Ravintola Lounasaika', short: 'Lounasaika', customer: 'Lounasaika Oy', area: 'Espoo', keyRequired: true,
+    address: 'Esimerkkiraitti 7, 02100 Espoo',
+    notes: 'Keittiö siivotaan lounaan jälkeen. Avain ravintolapäälliköltä.',
     contact: { name: 'Riikka Ravintola', phone: '040 000 0108', email: 'riikka@lounasaika.example' } },
   { id: 's9', name: 'Kauppakeskus Kehä', short: 'Kauppakeskus Kehä', customer: 'Kehä Kiinteistöt Oy', area: 'Vantaa', keyRequired: true,
+    address: 'Demotie 1, 01300 Vantaa',
+    notes: 'Siivous ennen liikkeiden aukeamista. Kulku lastauslaiturin kautta.',
     contact: { name: 'Kerttu Kehä', phone: '040 000 0109', email: 'kerttu@kehakiinteistot.example' } },
 ];
 

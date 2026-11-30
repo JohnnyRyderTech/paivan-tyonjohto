@@ -17,7 +17,7 @@ const STEPS = [
   <>Merkitse <em>Leena Kuvitelma</em> sairaaksi: varastolle ei löydy ketään. Eskaloi, niin saat yhteystiedot ja viestiluonnoksen.</>,
   <>Paina <em>▶ Toista</em> tai siirrä kelloa: klo 07:10 Mikon vuoro muuttuu varoitukseksi ⚠, koska hän ei ole kirjautunut.</>,
   <>Kokeile sairastumista kesken päivän (esim. klo 12), vuoron siirtoa ja asiakkaan perumaa.</>,
-  <>Klikkaa siivoojan nimeä nähdäksesi kuormituksen. Väärä klikkaus? <em>↶ Kumoa</em> tai Ctrl+Z.</>,
+  <>Klikkaa siivoojan nimeä (kuormitus) tai vuoron paneelissa kohteen nimeä (osoite, Google Maps, kulkuohjeet). Väärä klikkaus? <em>↶ Kumoa</em> tai Ctrl+Z.</>,
 ];
 
 export default function DemoGuide() {

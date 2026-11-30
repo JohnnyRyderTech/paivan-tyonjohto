@@ -364,6 +364,23 @@ h1 { font-weight: 650; }
 .contact, .mini-list li { border-radius: 12px; }
 .escalation textarea, .field select, .field input { border-radius: 12px; }
 
+/* 10c ─ Kohteen tiedot */
+.site-link {
+  background: none; border: 0; padding: 0; font: inherit; font-weight: 650; color: var(--text);
+  text-align: left; cursor: pointer; text-decoration: underline; text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+}
+.site-link:hover { color: var(--brand); text-decoration-color: currentColor; }
+.site-info-btn { margin: -.1rem 0 .9rem; }
+.address-card {
+  display: grid; grid-template-columns: auto 1fr; gap: .25rem .7rem; align-items: start;
+  margin-top: .75rem; padding: .85rem .9rem; border-radius: 14px; background: var(--brand-50); border: 1px solid #d3e2d9;
+}
+.address-pin { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--brand); color: #fff; }
+.address-text { display: flex; flex-direction: column; }
+.maps-actions { grid-column: 1 / -1; margin-top: .5rem; }
+.notes { background: var(--surface-2); padding: .6rem .75rem; border-radius: 12px; margin: 0; }
+
 /* 11 ─ Responsiivisuus */
 
 /* Keskikokoinen näyttö: kaksi saraketta, vuoron tiedot alapaneelissa */

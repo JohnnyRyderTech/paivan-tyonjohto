@@ -5,7 +5,7 @@ import { badgeKind, fmtHours, phaseLabel } from './format.js';
 import LoadMeter from './LoadMeter.jsx';
 
 // Siivoojan tiedot modaali-ikkunassa. Natiivi <dialog>: Esc sulkee ja fokus pysyy ikkunassa.
-export default function CleanerModal({ state, cleanerId, now, onClose, onMarkSick }) {
+export default function CleanerModal({ state, cleanerId, now, onClose, onMarkSick, onOpenSite }) {
   const ref = useRef(null);
   const cleaner = state.cleaners.find((c) => c.id === cleanerId);
 
@@ -73,7 +73,7 @@ export default function CleanerModal({ state, cleanerId, now, onClose, onMarkSic
         <ul className="mini-list small">
           {knownSites.map((s) => (
             <li key={s.id}>
-              <span>{s.name}</span>
+              <button className="site-link" onClick={() => { ref.current.close(); onOpenSite(s.id); }}>{s.name}</button>
               <span className="muted">{s.area}{s.keyRequired ? ' · avain hallussa' : ''}</span>
             </li>
           ))}

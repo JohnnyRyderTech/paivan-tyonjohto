@@ -15,7 +15,7 @@ Siivousyrityksen työnjohtajan aamu voi muuttua yhdellä viestillä: joku sairas
 - Kaikki data on keksittyä.
 
 ### Testaus
-- 55 automaattista yksikkötestiä (Vitest): aikataululogiikka (päällekkäisyys, siirtymäaika, kuormitus), sijaisten järjestys ja poissulkeminen, kellon tilat, kaikki tilamuutokset ja kumoaminen.
+- 58 automaattista yksikkötestiä (Vitest): aikataululogiikka (päällekkäisyys, siirtymäaika, kuormitus), sijaisten järjestys ja poissulkeminen, kellon tilat, kaikki tilamuutokset ja kumoaminen.
 - Testit käyvät läpi myös demon ohjeen skenaariot esimerkkidatalla, joten ohjeessa luvattu toimii.
 - Käyttöliittymä on tarkistettu käsin ja kuvakaappauksin työpöytä-, tabletti- ja puhelinkoossa.
 

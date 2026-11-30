@@ -1,7 +1,7 @@
 // localStorage-tallennus. Kääritty try/catchiin: yksityinen selaustila tai täysi
 // tallennustila ei saa kaataa demoa, jolloin demo toimii vain muistissa.
 
-const KEY = 'paivan-tyonjohto:v4';
+const KEY = 'paivan-tyonjohto:v5';
 
 export function loadState() {
   try {

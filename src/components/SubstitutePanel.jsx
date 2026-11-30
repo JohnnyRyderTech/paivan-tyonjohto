@@ -10,7 +10,7 @@ const TITLE = {
   done: 'Valmis vuoro',
 };
 
-export default function SubstitutePanel({ state, shift, now, onAssign, onEscalate, onNotified, onCancel, onCheckIn, onUnassign, onClose }) {
+export default function SubstitutePanel({ state, shift, now, onAssign, onEscalate, onNotified, onCancel, onCheckIn, onUnassign, onOpenSite, onClose }) {
   if (!shift) {
     return (
       <div className="card">
@@ -36,13 +36,19 @@ export default function SubstitutePanel({ state, shift, now, onAssign, onEscalat
         <button className="btn-link small" onClick={onClose}>Sulje</button>
       </div>
       <p>
-        <strong>{site?.name}</strong> {shift.start}–{shift.end}
+        <button className="site-link" onClick={() => onOpenSite(site.id)} title="Näytä kohteen tiedot ja sijainti">
+          {site?.name}
+        </button>{' '}
+        <span className="shift-time">{shift.start}–{shift.end}</span>
         <br />
         <span className="muted small">
           {current ? `Nyt: ${current.name}` : 'Ei tekijää'}
           {site?.keyRequired ? ' · vaatii avaimen' : ''}
         </span>
       </p>
+      <button className="btn btn-small btn-ghost site-info-btn" onClick={() => onOpenSite(site.id)}>
+        📍 Kohteen tiedot ja sijainti
+      </button>
 
       {shiftPhase(shift, now) === 'late' && current && (
         <div className="notice notice-late">

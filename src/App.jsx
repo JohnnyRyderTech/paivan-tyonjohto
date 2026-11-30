@@ -7,6 +7,7 @@ import DemoGuide from './components/DemoGuide.jsx';
 import CleanerList from './components/CleanerList.jsx';
 import CleanerModal from './components/CleanerModal.jsx';
 import SickDialog from './components/SickDialog.jsx';
+import SiteModal from './components/SiteModal.jsx';
 import DayView from './components/DayView.jsx';
 import AddShiftForm from './components/AddShiftForm.jsx';
 import SubstitutePanel from './components/SubstitutePanel.jsx';
@@ -18,6 +19,7 @@ export default function App() {
   const [selectedShiftId, setSelectedShiftId] = useState(null);
   const [openCleanerId, setOpenCleanerId] = useState(null);
   const [sickCleanerId, setSickCleanerId] = useState(null);
+  const [openSiteId, setOpenSiteId] = useState(null);
 
   const now = fromMinutes(nowMin);
   const selectedShift = state.shifts.find((s) => s.id === selectedShiftId) ?? null;
@@ -76,6 +78,7 @@ export default function App() {
               onCancel={shiftAction('CANCEL_SHIFT')}
               onCheckIn={shiftAction('CHECK_IN', { time: now })}
               onUnassign={shiftAction('UNASSIGN')}
+              onOpenSite={setOpenSiteId}
               onClose={() => setSelectedShiftId(null)}
             />
           </div>
@@ -90,7 +93,11 @@ export default function App() {
           now={now}
           onClose={() => setOpenCleanerId(null)}
           onMarkSick={setSickCleanerId}
+          onOpenSite={setOpenSiteId}
         />
+      )}
+      {openSiteId && (
+        <SiteModal state={state} siteId={openSiteId} now={now} onClose={() => setOpenSiteId(null)} />
       )}
       {sickCleanerId && (
         <SickDialog

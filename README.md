@@ -3,7 +3,7 @@
 Selaimessa toimiva minidemo siivousyrityksen työnjohtajalle: päivän vuorojen hallinta ja
 **sairastumisten paikkaus sijaisehdotuksilla**.
 
-> Kaikki data on keksittyä (puhelinnumerot 040 000 0xxx, sähköpostit .example-verkkotunnusta). Demo ei käsittele oikeita henkilötietoja eikä ole yhteydessä mihinkään oikeaan järjestelmään.
+> Kaikki data on keksittyä (puhelinnumerot 040 000 0xxx, sähköpostit .example-verkkotunnusta, katuosoitteet keksittyjä). Demo ei käsittele oikeita henkilötietoja eikä ole yhteydessä mihinkään oikeaan järjestelmään.
 
 **Demo:** https://siivousyritysdemo.netlify.app  
 **Lähdekoodi:** https://github.com/JohnnyRyderTech/paivan-tyonjohto
@@ -22,7 +22,7 @@ Siivousyrityksen työnjohtajan aamu voi muuttua yhdellä viestillä: joku sairas
 - Kaikki data on keksittyä.
 
 ### Testaus
-- 55 automaattista yksikkötestiä (Vitest): aikataululogiikka (päällekkäisyys, siirtymäaika, kuormitus), sijaisten järjestys ja poissulkeminen, kellon tilat, kaikki tilamuutokset ja kumoaminen.
+- 58 automaattista yksikkötestiä (Vitest): aikataululogiikka (päällekkäisyys, siirtymäaika, kuormitus), sijaisten järjestys ja poissulkeminen, kellon tilat, kaikki tilamuutokset ja kumoaminen.
 - Testit käyvät läpi myös demon ohjeen skenaariot esimerkkidatalla, joten ohjeessa luvattu toimii.
 - Käyttöliittymä on tarkistettu käsin ja kuvakaappauksin työpöytä-, tabletti- ja puhelinkoossa.
 
@@ -52,7 +52,10 @@ Siivousyrityksen työnjohtajan aamu voi muuttua yhdellä viestillä: joku sairas
    Ikkuna näyttää esikatselun aukeavista ja hänelle jäävistä vuoroista ennen vahvistusta.
 8. **Aikajana siivoojittain:** rivi per siivooja, vuorot palkkeina, nykyhetken viiva ja oma rivi avoimille vuoroille.
    Näkymää voi vaihtaa listaan.
-9. **Kumoa** (painike tai Ctrl+Z) peruu enintään 20 viimeisintä toimintoa. **Palauta demodata** palauttaa lähtötilanteen.
+9. **Kohteen tiedot:** vuoron paneelista (tai siivoojan tutuista kohteista) aukeaa kohteen ikkuna:
+   osoite ja pikalinkit Google Mapsiin (kartta ja reittiohjeet), yhteyshenkilö, kulkuohjeet,
+   päivän vuorot kohteessa ja kohteen tuntevat siivoojat.
+10. **Kumoa** (painike tai Ctrl+Z) peruu enintään 20 viimeisintä toimintoa. **Palauta demodata** palauttaa lähtötilanteen.
 
 ## Käynnistys
 
@@ -73,6 +76,7 @@ src/
   logic/schedule.js       aikalaskenta, päällekkäisyys, validointi
   logic/substitutes.js    sijaisehdotusten säännöt ja pisteytys
   logic/messages.js       viestiluonnos asiakkaalle eskaloinnissa
+  logic/maps.js           Google Maps -linkit (Maps URLs, ei API-avainta)
   logic/clock.js          simuloitu kello ja vuoron vaihe (tulossa / käynnissä / tehty / ei aloitettu)
   logic/*.test.js         yksikkötestit
   state/reducer.js        kaikki tilamuutokset (sairastuminen, sijainen/siirto, eskalointi)
